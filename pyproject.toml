@@ -1,0 +1,12 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"   # src/ must also run on the container's older Python
+extend-exclude = [".local_run"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]

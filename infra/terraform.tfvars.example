@@ -1,0 +1,11 @@
+# Copy to terraform.tfvars and edit.
+
+github_repository = "your-github-user/banking77-mlops"
+
+# aws_region    = "eu-central-1"
+# endpoint_type = "serverless"
+# enable_studio = false
+
+# Set to false if 'terraform apply' reports that the GitHub OIDC provider
+# already exists in your account.
+# create_github_oidc_provider = true

@@ -1,0 +1,15 @@
+# Everything needed on your laptop and in CI.
+# The code that runs inside SageMaker jobs uses the libraries that are
+# preinstalled in the SageMaker scikit-learn container instead.
+
+sagemaker>=3.31,<4      # SageMaker Python SDK v3: defines the pipeline
+boto3                   # AWS API client
+datasets>=4             # downloads Banking77 from Hugging Face
+pandas
+scikit-learn
+joblib
+
+# development
+pytest
+moto[s3,ssm,sagemaker]  # fake AWS for unit tests
+ruff
