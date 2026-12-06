@@ -1,11 +1,11 @@
-# Continuous training: a change to the ML code on main updates the SageMaker
+# Continuous training: a change to the ML code on master updates the SageMaker
 # pipeline and starts a run. The job fails if the run fails, for example when
 # the model does not pass the quality gate.
 name: Train
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - "src/**"
       - "pipelines/**"
