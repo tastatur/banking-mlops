@@ -53,8 +53,8 @@ data "aws_iam_policy_document" "github_assume" {
       test     = "StringLike"
       variable = "token.actions.githubusercontent.com:sub"
       values = [
-        "repo:${local.github_owner}/${local.github_repo}:ref:refs/heads/main",
-        "repo:${local.github_owner}@*/${local.github_repo}@*:ref:refs/heads/main",
+        "repo:${local.github_owner}/${local.github_repo}:ref:refs/heads/master",
+        "repo:${local.github_owner}@*/${local.github_repo}@*:ref:refs/heads/master",
       ]
     }
   }
