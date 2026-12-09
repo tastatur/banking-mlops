@@ -57,7 +57,7 @@ def get_pipeline(
         region=region,
         version=SKLEARN_VERSION,
         py_version="py3",
-        instance_type="ml.m5.large",
+        instance_type="ml.t3.medium",
     )
 
     # ------------------------------------------------------------------
