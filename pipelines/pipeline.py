@@ -57,14 +57,14 @@ def get_pipeline(
         region=region,
         version=SKLEARN_VERSION,
         py_version="py3",
-        instance_type="ml.t2.medium",
+        instance_type="ml.m5.large",
     )
 
     # ------------------------------------------------------------------
     # Parameters: values you can change per run without touching the code.
     # ------------------------------------------------------------------
     input_data = ParameterString(name="InputDataUri", default_value=f"s3://{bucket}/data/raw/v1")
-    instance_type = ParameterString(name="InstanceType", default_value="ml.t2.medium")
+    instance_type = ParameterString(name="InstanceType", default_value="ml.m5.large")
     # Hyperparameters travel to the training job as strings, so they are
     # declared as string parameters. train.py converts them with argparse.
     reg_strength = ParameterString(name="RegularizationC", default_value="10.0")
@@ -215,7 +215,7 @@ def get_pipeline(
             model_package_group_name=model_package_group,
             content_types=["application/json"],
             response_types=["application/json"],
-            inference_instances=["ml.t2.medium"],
+            inference_instances=["ml.m5.large"],
             approval_status=approval_status,
             description="Banking77 intent classifier (TF-IDF + logistic regression)",
             model_metrics=ModelMetrics(

@@ -20,7 +20,7 @@ EXECUTION_ROLE_ARN = os.environ["EXECUTION_ROLE_ARN"]
 ENDPOINT_TYPE = os.environ.get("ENDPOINT_TYPE", "serverless")
 SERVERLESS_MEMORY_MB = int(os.environ.get("SERVERLESS_MEMORY_MB", "2048"))
 SERVERLESS_MAX_CONCURRENCY = int(os.environ.get("SERVERLESS_MAX_CONCURRENCY", "1"))
-INSTANCE_TYPE = os.environ.get("INSTANCE_TYPE", "ml.t2.medium")
+INSTANCE_TYPE = os.environ.get("INSTANCE_TYPE", "ml.m5.large")
 
 
 def production_variant(model_name: str) -> dict:
