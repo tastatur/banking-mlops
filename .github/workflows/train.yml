@@ -44,7 +44,7 @@ jobs:
       # credentials of the role Terraform created (infra/iam_github.tf).
       - uses: aws-actions/configure-aws-credentials@v6
         with:
-          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
 
       - name: Create or update the pipeline

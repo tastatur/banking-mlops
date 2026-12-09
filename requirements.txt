@@ -3,7 +3,7 @@
 # preinstalled in the SageMaker scikit-learn container instead.
 
 sagemaker>=3.31,<4      # SageMaker Python SDK v3: defines the pipeline
-boto3                   # AWS API client
+boto3[crt]                   # AWS API client
 datasets>=4             # downloads Banking77 from Hugging Face
 pandas
 scikit-learn
